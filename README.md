@@ -1,0 +1,2 @@
+# ENC222-0153-2024-KEITH-OGALLOH-WEEK-7-C-
+Week 6 ;Inheritannce
